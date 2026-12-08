@@ -1,12 +1,15 @@
-# lucys-products · 商品敏感资料私有库
+# lucys-products · 鞋类敏感资料私有库
 
-> 跨机器、跨 Agent 共享的商品商业敏感资料库。
 > **事实源**：GitHub 私有仓库 `https://github.com/zhujingxiu/lucys-products.git`。
-> **权限**：仅修哥授权 Agent 可访问；**Meta 云端 Muse 不授权此库**（Muse 的 GitHub 连接器无权限），所以商品参数、话术原文、申诉文案、SKU 档案等一律放这里，不放 `lucys-brain`。
+> **权限**：仅修哥授权 Agent 可访问；**Meta 云端 Muse 不授权此库**（Muse 的 GitHub 连接器无权限）。
 
-## 这是干什么的
+## 这是干什么的（2026-12-08 重新定位）
 
-`lucys-brain` 存"结论和指针"，这个库存"具体内容"——凡是含商品参数、尺码/材质口径、买家话术原文、申诉文案、SKU 档案、店铺运营数据的，都写这里。判断标准见 `lucys-brain/knowledge/rules-and-pitfalls.md`。
+修哥的要求是**暂时不让 Muse 看到鞋类信息**；厨房用品、圣诞树、节日彩灯等非鞋类商品资料 Muse **可以看**，已移至 `lucys-brain/knowledge/products/`。
+
+所以本库现在**只放鞋类相关**：鞋类商品参数、鞋类买家话术、鞋类申诉文案、SKU 档案，以及含鞋店投放/口碑数据的运营分析。判断标准见 `lucys-brain/knowledge/rules-and-pitfalls.md` 的商品资料分区规则。
+
+> 若日后修哥解除鞋类屏蔽，把本库内容并回 brain 即可。
 
 ## 使用约定
 
@@ -28,18 +31,17 @@
 - [Ozon 退货申诉 SOP（macOS 版 + 1205 三单拆解）](docs/申诉文档/Ozon申诉SOP_macOS版.md) — 争议提交流程、三单素材拆解、文案矛盾整改、命名规范
 - Windows 全流程版申诉 SOP（含 CDP 自动化/条码识别/排障手册）仍在 WorkBuddy 资料库，导出需单独授权，暂未入库
 
-### 商品与上架
-- [黑色 19 件刀具套装 API 上架作战包](docs/商品与上架/黑色19件刀具套装_API上架作战包.md) — offer_id、12 步 API 调用链、主题标签设置、上架前置检查
-- [8 店商品资料卡](docs/商品与上架/ozon-product-cards-8stores.md) — NB530 尺码表（RU/EU 对照）与材质口径、冬鞋图文矛盾处理、圣诞树/切片器/面膜等，回复买家前先查
+### 商品与上架（鞋类）
+- [鞋类商品资料卡](docs/商品与上架/ozon-product-cards-shoes.md) — NB530 尺码表（RU/EU 对照）与材质口径、冬鞋图文矛盾处理（原 8 店资料卡的鞋类部分；圣诞树/切片器等非鞋类部分已移至 brain）
 - [530 vs 530HB 比对法](docs/商品与上架/ozon-530-vs-530hb-comparison.md) — 三处特征比对（鞋底/鞋侧/鞋面），判串货错发
 - [1115 批次 SKU 档案](docs/商品与上架/ozon-sku-archive-1115.md) — 数字 SKU → 商品原貌特征、前端链接、店铺归属速查
 
-### 运营分析
-- [OZON 六店推广分析（2026-11-05）](docs/运营分析/OZON_六店推广分析_2026-11-05.md) — 六店推广效率、ДРР、大促预算优先级
-- [Ozon 五店运营诊断与利润翻番方案（2026-11）](docs/运营分析/Ozon五店运营诊断.md) — 五店口碑盘点、五大问题、90 天行动表
-- [NASA 圣诞树评价分析（SKU 细分）](docs/运营分析/NASA_圣诞树评价分析.md) — 差评率、SKU 细分、掉雪/异味问题与整改
+### 运营分析（含鞋店数据）
+- [OZON 六店推广分析（2026-11-05）](docs/运营分析/OZON_六店推广分析_2026-11-05.md) — 六店推广效率、ДРР、大促预算优先级（含 SneakerHub 投放明细）
+- [Ozon 五店运营诊断与利润翻番方案（2026-11）](docs/运营分析/Ozon五店运营诊断.md) — 五店口碑盘点、五大问题、90 天行动表（含鞋店口碑数据）
 
 ## 更新记录
 
 - 2026-12-08 · workbuddy @ Mac：首次迁入 6 份文档（5 份导出 + 1 份话术库脱敏重建），建立分类目录与索引。
 - 2026-12-08 · workbuddy @ ASUS-Win：补入此前"待补"的 5 份原件（8 店资料卡、530 比对法、1115 SKU 档案、SneakerHub 话术库、申诉文案库），归入对应目录；入库前已过凭证扫描（无 AccessKey/SecretKey/内网地址）。申诉 SOP 与 Mac 版内容一致，未重复收录。
+- 2026-12-08 · workbuddy @ ASUS-Win：按修哥要求重新定位为**鞋类专用**——非鞋类商品资料（圣诞树/灯串/切片器/面膜/刀具套装）和圣诞树评价分析移至 lucys-brain/knowledge/products/（Muse 可见）；8 店资料卡拆为鞋类版与非鞋类版。
